@@ -31,15 +31,23 @@ itself is on the branch
 - Removing it turns `first_available` groups back into `all` groups; the
   built-in integration ignores the option.
 
-## Install with HACS
+## Install from the Marketplace
 
-1. HACS → menu → **Custom repositories** → add
-   `https://github.com/tioan/ha-group-first-available`, type **Integration**.
-2. Install **Group with first available media player mode**.
-3. Restart Home Assistant.
+Home Assistant 2026.11 and newer (the Marketplace is the built-in successor of
+HACS):
+
+1. Settings → Marketplace → **Add from link**, enter
+   `tioan/ha-group-first-available`, select **Add** (type **Integration** if
+   asked). Adding a link needs the Marketplace's GitHub connection; it asks for
+   it.
+2. Open the repository, select **Install**. The dialog warns that this replaces
+   the built-in group integration; confirm.
+3. Restart Home Assistant (Settings → System → Repairs offers it).
 4. Settings → Devices & services → Helpers → Create helper → Group → Media
    player group, set **Mode** to **First available**. Existing media player
    groups get the option in their settings.
+
+To go back: uninstall it in the Marketplace and restart Home Assistant.
 
 YAML:
 
