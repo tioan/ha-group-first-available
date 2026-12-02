@@ -14,8 +14,10 @@ media player groups get the option **Mode**.
 Use case: one announcement target per room that plays on exactly one speaker,
 with a fallback when the preferred speaker is offline.
 
-This is a stop-gap until the feature lands in Home Assistant Core. The change
-itself is on the branch
+This is a stop-gap until the feature lands in Home Assistant Core
+([home-assistant/core#196142](https://github.com/home-assistant/core/pull/196142),
+feature request [discussion #5775](https://github.com/orgs/home-assistant/discussions/5775)).
+The change itself is on the branch
 [`tioan/core:group-media-player-first-available`](https://github.com/tioan/core/tree/group-media-player-first-available).
 
 ## Warning
