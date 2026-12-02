@@ -1,0 +1,17 @@
+{
+  "domain": "group",
+  "name": "Group",
+  "categories": [
+    "helpers.calculate_value"
+  ],
+  "codeowners": [
+    "@tioan"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/tioan/ha-group-first-available",
+  "integration_type": "helper",
+  "iot_class": "calculated",
+  "quality_scale": "internal",
+  "issue_tracker": "https://github.com/tioan/ha-group-first-available/issues",
+  "version": "2026.11.3-first-available.1"
+}

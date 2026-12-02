@@ -1,0 +1,362 @@
+{
+    "config": {
+        "step": {
+            "binary_sensor": {
+                "data": {
+                    "all": "Todas as entidades",
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "name": "Nome"
+                },
+                "data_description": {
+                    "all": "Se est\u00e1 activado, o estado do grupo s\u00f3 est\u00e1 activado se todos os membros est\u00e1n activados. Se est\u00e1 desactivado, o estado do grupo est\u00e1 activado se calquera membro est\u00e1 activado."
+                },
+                "title": "Crear grupo"
+            },
+            "button": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "name": "Nome"
+                },
+                "title": "Crear grupo"
+            },
+            "calendar": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "name": "Nome"
+                },
+                "title": "Crear grupo"
+            },
+            "cover": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "name": "Nome"
+                },
+                "title": "Crear grupo"
+            },
+            "event": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "name": "Nome"
+                },
+                "title": "Crear grupo"
+            },
+            "fan": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "name": "Nome"
+                },
+                "title": "Crear grupo"
+            },
+            "light": {
+                "data": {
+                    "all": "Todas as entidades",
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "name": "Nome"
+                },
+                "data_description": {
+                    "all": "Se est\u00e1 activado, o estado do grupo s\u00f3 est\u00e1 activado se todos os membros est\u00e1n activados. Se est\u00e1 desactivado, o estado do grupo est\u00e1 activado se calquera membro est\u00e1 activado."
+                },
+                "title": "Crear grupo"
+            },
+            "lock": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "name": "Nome"
+                },
+                "title": "Crear grupo"
+            },
+            "media_player": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "name": "Nome"
+                },
+                "title": "Crear grupo"
+            },
+            "notify": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "name": "Nome"
+                },
+                "title": "Crear grupo"
+            },
+            "sensor": {
+                "data": {
+                    "device_class": "Clase de dispositivo",
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "ignore_non_numeric": "Ignorar os non num\u00e9ricos",
+                    "name": "Nome",
+                    "round_digits": "Arredondar o valor ao n\u00famero de decimais",
+                    "state_class": "Clase de estado",
+                    "type": "Tipo",
+                    "unit_of_measurement": "Unidade de medida"
+                },
+                "data_description": {
+                    "ignore_non_numeric": "Se est\u00e1 activado, o estado do grupo calc\u00falase se polo menos un membro ten un valor num\u00e9rico. Se est\u00e1 desactivado, o estado do grupo s\u00f3 se calcula se todos os membros do grupo te\u00f1en valores num\u00e9ricos."
+                },
+                "title": "Crear grupo"
+            },
+            "switch": {
+                "data": {
+                    "all": "Todas as entidades",
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "name": "Nome"
+                },
+                "data_description": {
+                    "all": "Se est\u00e1 activado, o estado do grupo s\u00f3 est\u00e1 activado se todos os membros est\u00e1n activados. Se est\u00e1 desactivado, o estado do grupo est\u00e1 activado se calquera membro est\u00e1 activado."
+                },
+                "title": "Crear grupo"
+            },
+            "user": {
+                "description": "Os grupos perm\u00edtenche crear unha nova entidade que representa varias entidades do mesmo tipo.",
+                "menu_options": {
+                    "binary_sensor": "Grupo de sensores binarios",
+                    "button": "Grupo de bot\u00f3ns",
+                    "calendar": "Grupo de calendarios",
+                    "cover": "Grupo de cubertas",
+                    "event": "Grupo de eventos",
+                    "fan": "Grupo de ventiladores",
+                    "light": "Grupo de luces",
+                    "lock": "Grupo de pechaduras",
+                    "media_player": "Grupo de reprodutores multimedia",
+                    "notify": "Grupo de notificaci\u00f3ns",
+                    "sensor": "Grupo de sensores",
+                    "switch": "Grupo de interruptores",
+                    "valve": "Grupo de v\u00e1lvulas"
+                },
+                "title": "Crear grupo"
+            },
+            "valve": {
+                "data": {
+                    "all": "Todas as entidades",
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "name": "Nome"
+                },
+                "data_description": {
+                    "all": "Se est\u00e1 activado, o estado do grupo s\u00f3 est\u00e1 activado se todos os membros est\u00e1n activados. Se est\u00e1 desactivado, o estado do grupo est\u00e1 activado se calquera membro est\u00e1 activado."
+                },
+                "title": "Crear grupo"
+            }
+        }
+    },
+    "entity_component": {
+        "_": {
+            "name": "Grupo",
+            "state": {
+                "closed": "Pechado",
+                "home": "Na casa",
+                "locked": "Bloqueado",
+                "not_home": "F\u00f3ra",
+                "off": "Apagado",
+                "ok": "OK",
+                "on": "Acendido",
+                "open": "Aberto",
+                "problem": "Problema",
+                "unlocked": "Desbloqueado"
+            },
+            "state_attributes": {
+                "entity_id": {
+                    "name": "Membros"
+                }
+            }
+        }
+    },
+    "issues": {
+        "device_classes_not_matching": {
+            "description": "As clases de dispositivo `{device_classes}` das entidades de orixe `{source_entities}` te\u00f1en que ser id\u00e9nticas para o grupo de sensores `{entity_id}`.\n\nCorrixe as clases de dispositivo nas entidades de orixe e recarga o grupo de sensores para solucionar este problema.",
+            "title": "As clases de dispositivo non son correctas"
+        },
+        "state_classes_not_matching": {
+            "description": "As clases de estado `{state_classes}` das entidades de orixe `{source_entities}` te\u00f1en que ser id\u00e9nticas para o grupo de sensores `{entity_id}`.\n\nCorrixe as clases de estado nas entidades de orixe e recarga o grupo de sensores para solucionar este problema.",
+            "title": "As clases de estado non son correctas"
+        },
+        "uoms_not_matching_device_class": {
+            "description": "As unidades de medida `{uoms}` dos sensores de entrada `{source_entities}` non son compatibles e non se poden converter coa clase de dispositivo `{device_class}` do grupo de sensores `{entity_id}`.\n\nCorrixe a unidade de medida nas entidades de orixe e recarga o grupo de sensores para solucionar este problema.",
+            "title": "As unidades de medida non son correctas"
+        },
+        "uoms_not_matching_no_device_class": {
+            "description": "As unidades de medida `{uoms}` dos sensores de entrada `{source_entities}` non son compatibles cando non se usa unha clase de dispositivo no grupo de sensores `{entity_id}`.\n\nCorrixe a unidade de medida nas entidades de orixe ou define unha clase de dispositivo axeitada no grupo de sensores e recarga o grupo de sensores para solucionar este problema.",
+            "title": "As unidades de medida non son correctas"
+        }
+    },
+    "options": {
+        "step": {
+            "binary_sensor": {
+                "data": {
+                    "all": "Todas as entidades",
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros"
+                },
+                "data_description": {
+                    "all": "Se est\u00e1 activado, o estado do grupo s\u00f3 est\u00e1 activado se todos os membros est\u00e1n activados. Se est\u00e1 desactivado, o estado do grupo est\u00e1 activado se calquera membro est\u00e1 activado."
+                }
+            },
+            "button": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros"
+                }
+            },
+            "calendar": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros"
+                }
+            },
+            "cover": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros"
+                }
+            },
+            "fan": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros"
+                }
+            },
+            "light": {
+                "data": {
+                    "all": "Todas as entidades",
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros"
+                },
+                "data_description": {
+                    "all": "Se est\u00e1 activado, o estado do grupo s\u00f3 est\u00e1 activado se todos os membros est\u00e1n activados. Se est\u00e1 desactivado, o estado do grupo est\u00e1 activado se calquera membro est\u00e1 activado."
+                }
+            },
+            "lock": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros"
+                }
+            },
+            "media_player": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros"
+                }
+            },
+            "notify": {
+                "data": {
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros"
+                }
+            },
+            "sensor": {
+                "data": {
+                    "device_class": "Clase de dispositivo",
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros",
+                    "ignore_non_numeric": "Ignorar os non num\u00e9ricos",
+                    "round_digits": "Arredondar o valor ao n\u00famero de decimais",
+                    "state_class": "Clase de estado",
+                    "type": "Tipo",
+                    "unit_of_measurement": "Unidade de medida"
+                },
+                "data_description": {
+                    "ignore_non_numeric": "Se est\u00e1 activado, o estado do grupo calc\u00falase se polo menos un membro ten un valor num\u00e9rico. Se est\u00e1 desactivado, o estado do grupo s\u00f3 se calcula se todos os membros do grupo te\u00f1en valores num\u00e9ricos."
+                }
+            },
+            "switch": {
+                "data": {
+                    "all": "Todas as entidades",
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros"
+                },
+                "data_description": {
+                    "all": "Se est\u00e1 activado, o estado do grupo s\u00f3 est\u00e1 activado se todos os membros est\u00e1n activados. Se est\u00e1 desactivado, o estado do grupo est\u00e1 activado se calquera membro est\u00e1 activado."
+                }
+            },
+            "valve": {
+                "data": {
+                    "all": "Todas as entidades",
+                    "entities": "Membros",
+                    "hide_members": "Ocultar membros"
+                },
+                "data_description": {
+                    "all": "Se est\u00e1 activado, o estado do grupo s\u00f3 est\u00e1 activado se todos os membros est\u00e1n activados. Se est\u00e1 desactivado, o estado do grupo est\u00e1 activado se calquera membro est\u00e1 activado."
+                }
+            }
+        }
+    },
+    "selector": {
+        "type": {
+            "options": {
+                "first_available": "Primeiro dispo\u00f1ible",
+                "last": "Actualizado m\u00e1is recentemente",
+                "max": "M\u00e1ximo",
+                "mean": "Media aritm\u00e9tica",
+                "median": "Mediana",
+                "min": "M\u00ednimo",
+                "product": "Produto",
+                "range": "Intervalo estat\u00edstico",
+                "stdev": "Desviaci\u00f3n t\u00edpica",
+                "sum": "Suma"
+            }
+        }
+    },
+    "services": {
+        "reload": {
+            "description": "Recarga a configuraci\u00f3n dos grupos, as entidades e os servizos de notificaci\u00f3n desde a configuraci\u00f3n YAML.",
+            "name": "Recargar grupos"
+        },
+        "remove": {
+            "description": "Elimina un grupo.",
+            "fields": {
+                "object_id": {
+                    "description": "ID do obxecto deste grupo. Este ID do obxecto \u00fasase como parte do ID da entidade. Formato do ID da entidade: [domain].[object_id].",
+                    "name": "ID do obxecto"
+                }
+            },
+            "name": "Eliminar grupo"
+        },
+        "set": {
+            "description": "Crea ou actualiza un grupo.",
+            "fields": {
+                "add_entities": {
+                    "description": "Lista de membros que se van engadir ao grupo. Non se pode usar xunto con `Entities` ou `Remove entities`.",
+                    "name": "Engadir entidades"
+                },
+                "all": {
+                    "description": "Activa esta opci\u00f3n se o grupo s\u00f3 se debe usar cando todas as entidades estean no estado `on`.",
+                    "name": "Todos"
+                },
+                "entities": {
+                    "description": "Lista de todos os membros do grupo. Non se pode usar xunto con `Add entities` ou `Remove entities`.",
+                    "name": "Entidades"
+                },
+                "icon": {
+                    "description": "Nome da icona do grupo.",
+                    "name": "Icona"
+                },
+                "name": {
+                    "description": "Nome do grupo.",
+                    "name": "Nome"
+                },
+                "object_id": {
+                    "description": "ID do obxecto deste grupo. Este ID do obxecto \u00fasase como parte do ID da entidade. Formato do ID da entidade: [domain].[object_id].",
+                    "name": "ID do obxecto"
+                },
+                "remove_entities": {
+                    "description": "Lista de membros que se van quitar dun grupo. Non se pode usar xunto con `Entities` ou `Add entities`.",
+                    "name": "Quitar entidades"
+                }
+            },
+            "name": "Definir grupo"
+        }
+    },
+    "title": "Grupo"
+}

@@ -1,0 +1,10 @@
+ha-group-first-available
+
+custom_components/group is a modified copy of the "group" integration of
+Home Assistant Core (https://github.com/home-assistant/core), Copyright the
+Home Assistant authors, licensed under the Apache License 2.0 (LICENSE.md).
+
+Modifications (patches/first-available.patch, overlay/, manifest.json):
+a "mode" option for media player groups with the value "first_available".
+The patch is a backport of
+https://github.com/tioan/core/commit/ea451285aab1da7da5acbbb1d82b3b7d2108316c

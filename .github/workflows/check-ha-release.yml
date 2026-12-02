@@ -1,0 +1,64 @@
+name: Check for new Home Assistant release
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Compare versions
+        id: version
+        run: |
+          latest="$(curl -fsSL https://pypi.org/pypi/homeassistant/json | jq -r .info.version)"
+          built="$(jq -r .homeassistant hacs.json)"
+          echo "latest=$latest" >> "$GITHUB_OUTPUT"
+          echo "built=$built" >> "$GITHUB_OUTPUT"
+          echo "Latest: $latest, built for: $built"
+
+      - name: Try the build
+        id: build
+        if: steps.version.outputs.latest != steps.version.outputs.built
+        env:
+          LATEST: ${{ steps.version.outputs.latest }}
+        run: |
+          if scripts/build.sh "$LATEST" 1 > build.log 2>&1; then
+            echo "result=applies cleanly" >> "$GITHUB_OUTPUT"
+          else
+            echo "result=FAILS, rebase needed" >> "$GITHUB_OUTPUT"
+          fi
+          cat build.log
+
+      - name: Open issue
+        if: steps.version.outputs.latest != steps.version.outputs.built
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LATEST: ${{ steps.version.outputs.latest }}
+          BUILT: ${{ steps.version.outputs.built }}
+          RESULT: ${{ steps.build.outputs.result }}
+        run: |
+          title="Home Assistant $LATEST released"
+          if gh issue list --state open --search "\"$title\" in:title" --json number --jq 'length' | grep -qv '^0$'; then
+            echo "Issue already open"
+            exit 0
+          fi
+          gh issue create --title "$title" --body "$(cat <<BODY
+          Home Assistant $LATEST is out; this integration is built for $BUILT.
+
+          Patch against $LATEST: **$RESULT**.
+
+          Before updating Home Assistant Core: run \`scripts/build.sh $LATEST 1\`,
+          commit, tag and release, then update the integration in HACS. Or remove
+          the integration before the update.
+          BODY
+          )"

@@ -1,0 +1,34 @@
+{
+  "config": {
+    "step": {
+      "media_player": {
+        "data": {
+          "mode": "Mode"
+        },
+        "data_description": {
+          "mode": "With \"All members\", commands are sent to all members. With \"First available\", the group mirrors the first member in the listed order that is available, and all commands, including media and announcements, are sent to that member only."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "media_player": {
+        "data": {
+          "mode": "Mode"
+        },
+        "data_description": {
+          "mode": "With \"All members\", commands are sent to all members. With \"First available\", the group mirrors the first member in the listed order that is available, and all commands, including media and announcements, are sent to that member only."
+        }
+      }
+    }
+  },
+  "selector": {
+    "mode": {
+      "options": {
+        "all": "All members",
+        "first_available": "First available"
+      }
+    }
+  }
+}

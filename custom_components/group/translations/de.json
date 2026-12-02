@@ -1,0 +1,376 @@
+{
+  "config": {
+    "step": {
+      "binary_sensor": {
+        "data": {
+          "all": "Alle Entitäten",
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "name": "Name"
+        },
+        "data_description": {
+          "all": "Wenn aktiviert, ist der Zustand der Gruppe nur dann „Ein“, wenn alle Mitglieder „Ein“ sind. Wenn deaktiviert, ist der Zustand der Gruppe „Ein“, wenn ein beliebiges Mitglied „Ein“ ist."
+        },
+        "title": "Gruppe erstellen"
+      },
+      "button": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "name": "Name"
+        },
+        "title": "Gruppe erstellen"
+      },
+      "calendar": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "name": "Name"
+        },
+        "title": "Gruppe erstellen"
+      },
+      "cover": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "name": "Name"
+        },
+        "title": "Gruppe erstellen"
+      },
+      "event": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "name": "Name"
+        },
+        "title": "Gruppe erstellen"
+      },
+      "fan": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "name": "Name"
+        },
+        "title": "Gruppe erstellen"
+      },
+      "light": {
+        "data": {
+          "all": "Alle Entitäten",
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "name": "Name"
+        },
+        "data_description": {
+          "all": "Wenn aktiviert, ist der Zustand der Gruppe nur dann „Ein“, wenn alle Mitglieder „Ein“ sind. Wenn deaktiviert, ist der Zustand der Gruppe „Ein“, wenn ein beliebiges Mitglied „Ein“ ist."
+        },
+        "title": "Gruppe erstellen"
+      },
+      "lock": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "name": "Name"
+        },
+        "title": "Gruppe erstellen"
+      },
+      "media_player": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "mode": "Modus",
+          "name": "Name"
+        },
+        "data_description": {
+          "mode": "Bei „Alle Mitglieder“ gehen Befehle an alle Mitglieder. Bei „Erstes verfügbares Mitglied“ übernimmt die Gruppe das erste Mitglied in der angegebenen Reihenfolge, das verfügbar ist, und alle Befehle, auch Medien und Durchsagen, gehen nur an dieses Mitglied."
+        },
+        "title": "Gruppe erstellen"
+      },
+      "notify": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "name": "Name"
+        },
+        "title": "Gruppe erstellen"
+      },
+      "sensor": {
+        "data": {
+          "device_class": "Geräteklasse",
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "ignore_non_numeric": "Nicht-numerisch ignorieren",
+          "name": "Name",
+          "round_digits": "Wert auf die Anzahl der Dezimalstellen runden",
+          "state_class": "Zustandsklasse",
+          "type": "Typ",
+          "unit_of_measurement": "Maßeinheit"
+        },
+        "data_description": {
+          "ignore_non_numeric": "Wenn aktiviert, wird der Zustand der Gruppe berechnet, wenn mindestens ein Mitglied einen numerischen Wert hat. Wenn deaktiviert, wird der Zustand der Gruppe nur berechnet, wenn alle Gruppenmitglieder numerische Werte haben."
+        },
+        "title": "Gruppe erstellen"
+      },
+      "switch": {
+        "data": {
+          "all": "Alle Entitäten",
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "name": "Name"
+        },
+        "data_description": {
+          "all": "Wenn aktiviert, ist der Zustand der Gruppe nur dann „Ein“, wenn alle Mitglieder „Ein“ sind. Wenn deaktiviert, ist der Zustand der Gruppe „Ein“, wenn ein beliebiges Mitglied „Ein“ ist."
+        },
+        "title": "Gruppe erstellen"
+      },
+      "user": {
+        "description": "Mithilfe einer Gruppe kannst du eine neue Entität erstellen, die mehrere Entitäten desselben Typs darstellt.",
+        "menu_options": {
+          "binary_sensor": "Binärsensor-Gruppe",
+          "button": "Tasten-Gruppe",
+          "calendar": "Kalendergruppe",
+          "cover": "Abdeckungen-Gruppe",
+          "event": "Ereignis-Gruppe",
+          "fan": "Ventilatoren-Gruppe",
+          "light": "Leuchten-Gruppe",
+          "lock": "Schlösser-Gruppe",
+          "media_player": "Mediaplayer-Gruppe",
+          "notify": "Benachrichtigungen-Gruppe",
+          "sensor": "Sensor-Gruppe",
+          "switch": "Schalter-Gruppe",
+          "valve": "Ventilgruppe"
+        },
+        "title": "Gruppe erstellen"
+      },
+      "valve": {
+        "data": {
+          "all": "Alle Entitäten",
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "name": "Name"
+        },
+        "data_description": {
+          "all": "Wenn aktiviert, ist der Zustand der Gruppe nur dann „Ein“, wenn alle Mitglieder „Ein“ sind. Wenn deaktiviert, ist der Zustand der Gruppe „Ein“, wenn ein beliebiges Mitglied „Ein“ ist."
+        },
+        "title": "Gruppe erstellen"
+      }
+    }
+  },
+  "entity_component": {
+    "_": {
+      "name": "Gruppe",
+      "state": {
+        "closed": "Geschlossen",
+        "home": "Zuhause",
+        "locked": "Verriegelt",
+        "not_home": "Abwesend",
+        "off": "Aus",
+        "ok": "OK",
+        "on": "Ein",
+        "open": "Geöffnet",
+        "problem": "Problem",
+        "unlocked": "Entriegelt"
+      },
+      "state_attributes": {
+        "entity_id": {
+          "name": "Mitglieder"
+        }
+      }
+    }
+  },
+  "issues": {
+    "device_classes_not_matching": {
+      "description": "Die Geräteklassen `{device_classes}` auf den Quell-Entitäten `{source_entities}` müssen für die Sensorgruppe `{entity_id}` identisch sein. \n\nBitte korrigiere die Geräteklassen auf den Quell-Entitäten und lade den Gruppensensor neu, um dieses Problem zu beheben.",
+      "title": "Geräteklassen sind nicht korrekt"
+    },
+    "state_classes_not_matching": {
+      "description": "Die Zustandsklassen `{state_classes}` auf den Quell-Entitäten `{source_entities}` müssen für die Sensorgruppe `{entity_id}` identisch sein. \n\nBitte korrigiere die Zustandsklassen der Quell-Entitäten und lade den Gruppensensor neu, um dieses Problem zu beheben.",
+      "title": "Zustandsklassen sind nicht korrekt"
+    },
+    "uoms_not_matching_device_class": {
+      "description": "Die Maßeinheiten `{uoms}` der Eingabesensoren `{source_entities}` sind nicht kompatibel und können mit der Geräteklasse `{device_class}` der Sensorgruppe `{entity_id}` nicht konvertiert werden. \n\nBitte korrigiere die Maßeinheit der Quell-Entitäten und lade den Gruppensensor neu, um dieses Problem zu beheben.",
+      "title": "Maßeinheiten sind nicht korrekt"
+    },
+    "uoms_not_matching_no_device_class": {
+      "description": "Die Maßeinheiten `{uoms}` der Eingabesensoren `{source_entities}` sind nicht kompatibel, wenn keine Geräteklasse der Sensorgruppe `{entity_id}` verwendet wird. \n\nBitte korrigiere die Maßeinheit der Quell-Entitäten oder lege eine geeignete Geräteklasse für die Sensorgruppe fest und lade den Gruppensensor neu, um dieses Problem zu beheben.",
+      "title": "Maßeinheiten sind nicht korrekt"
+    }
+  },
+  "options": {
+    "step": {
+      "binary_sensor": {
+        "data": {
+          "all": "Alle Entitäten",
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken"
+        },
+        "data_description": {
+          "all": "Wenn aktiviert, ist der Zustand der Gruppe nur dann „Ein“, wenn alle Mitglieder „Ein“ sind. Wenn deaktiviert, ist der Zustand der Gruppe „Ein“, wenn ein beliebiges Mitglied „Ein“ ist."
+        }
+      },
+      "button": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken"
+        }
+      },
+      "calendar": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken"
+        }
+      },
+      "cover": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken"
+        }
+      },
+      "fan": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken"
+        }
+      },
+      "light": {
+        "data": {
+          "all": "Alle Entitäten",
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken"
+        },
+        "data_description": {
+          "all": "Wenn aktiviert, ist der Zustand der Gruppe nur dann „Ein“, wenn alle Mitglieder „Ein“ sind. Wenn deaktiviert, ist der Zustand der Gruppe „Ein“, wenn ein beliebiges Mitglied „Ein“ ist."
+        }
+      },
+      "lock": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken"
+        }
+      },
+      "media_player": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "mode": "Modus"
+        },
+        "data_description": {
+          "mode": "Bei „Alle Mitglieder“ gehen Befehle an alle Mitglieder. Bei „Erstes verfügbares Mitglied“ übernimmt die Gruppe das erste Mitglied in der angegebenen Reihenfolge, das verfügbar ist, und alle Befehle, auch Medien und Durchsagen, gehen nur an dieses Mitglied."
+        }
+      },
+      "notify": {
+        "data": {
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken"
+        }
+      },
+      "sensor": {
+        "data": {
+          "device_class": "Geräteklasse",
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken",
+          "ignore_non_numeric": "Nicht-numerisch ignorieren",
+          "round_digits": "Wert auf die Anzahl der Dezimalstellen runden",
+          "state_class": "Zustandsklasse",
+          "type": "Typ",
+          "unit_of_measurement": "Maßeinheit"
+        },
+        "data_description": {
+          "ignore_non_numeric": "Wenn aktiviert, wird der Zustand der Gruppe berechnet, wenn mindestens ein Mitglied einen numerischen Wert hat. Wenn deaktiviert, wird der Zustand der Gruppe nur berechnet, wenn alle Gruppenmitglieder numerische Werte haben."
+        }
+      },
+      "switch": {
+        "data": {
+          "all": "Alle Entitäten",
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken"
+        },
+        "data_description": {
+          "all": "Wenn aktiviert, ist der Zustand der Gruppe nur dann „Ein“, wenn alle Mitglieder „Ein“ sind. Wenn deaktiviert, ist der Zustand der Gruppe „Ein“, wenn ein beliebiges Mitglied „Ein“ ist."
+        }
+      },
+      "valve": {
+        "data": {
+          "all": "Alle Entitäten",
+          "entities": "Mitglieder",
+          "hide_members": "Mitglieder verstecken"
+        },
+        "data_description": {
+          "all": "Wenn aktiviert, ist der Zustand der Gruppe nur dann „Ein“, wenn alle Mitglieder „Ein“ sind. Wenn deaktiviert, ist der Zustand der Gruppe „Ein“, wenn ein beliebiges Mitglied „Ein“ ist."
+        }
+      }
+    }
+  },
+  "selector": {
+    "mode": {
+      "options": {
+        "all": "Alle Mitglieder",
+        "first_available": "Erstes verfügbares Mitglied"
+      }
+    },
+    "type": {
+      "options": {
+        "first_available": "Erster verfügbarer Wert",
+        "last": "Aktuellster Wert",
+        "max": "Maximum",
+        "mean": "Arithmetisches Mittel",
+        "median": "Median",
+        "min": "Minimum",
+        "product": "Produkt",
+        "range": "Spannweite",
+        "stdev": "Standardabweichung",
+        "sum": "Summe"
+      }
+    }
+  },
+  "services": {
+    "reload": {
+      "description": "Lädt Gruppenkonfiguration, Entitäten und Benachrichtigungsdienste aus der YAML-Konfiguration neu.",
+      "name": "Gruppen neu laden"
+    },
+    "remove": {
+      "description": "Entfernt eine Gruppe.",
+      "fields": {
+        "object_id": {
+          "description": "Objekt-ID dieser Gruppe. Diese Objekt-ID wird als Teil der Entitäts-ID verwendet. Entitäts-ID-Format: [domain].[object_id].",
+          "name": "Objekt-ID"
+        }
+      },
+      "name": "Gruppe entfernen"
+    },
+    "set": {
+      "description": "Erstellt oder aktualisiert eine Gruppe.",
+      "fields": {
+        "add_entities": {
+          "description": "Liste der Mitglieder, die der Gruppe hinzugefügt werden sollen. Kann nicht in Kombination mit `Entitäten` oder `Entitäten entfernen` verwendet werden.",
+          "name": "Entitäten hinzufügen"
+        },
+        "all": {
+          "description": "Aktiviere diese Option, wenn die Gruppe nur verwendet werden soll, wenn sich alle Entitäten im Zustand `on` befinden.",
+          "name": "Alle"
+        },
+        "entities": {
+          "description": "Liste aller Mitglieder der Gruppe. Kann nicht in Kombination mit `Entitäten hinzufügen` oder `Entitäten entfernen` verwendet werden.",
+          "name": "Entitäten"
+        },
+        "icon": {
+          "description": "Name des Symbols für die Gruppe.",
+          "name": "Symbol"
+        },
+        "name": {
+          "description": "Name der Gruppe.",
+          "name": "Name"
+        },
+        "object_id": {
+          "description": "Objekt-ID dieser Gruppe. Diese Objekt-ID wird als Teil der Entitäts-ID verwendet. Entitäts-ID-Format: [domain].[object_id].",
+          "name": "Objekt-ID"
+        },
+        "remove_entities": {
+          "description": "Liste der Mitglieder, die aus einer Gruppe entfernt werden sollen. Kann nicht in Kombination mit `Entitäten` oder `Entitäten hinzufügen` verwendet werden.",
+          "name": "Entitäten entfernen"
+        }
+      },
+      "name": "Gruppe einstellen"
+    }
+  },
+  "title": "Gruppe"
+}

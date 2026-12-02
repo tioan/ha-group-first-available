@@ -1,0 +1,34 @@
+{
+  "config": {
+    "step": {
+      "media_player": {
+        "data": {
+          "mode": "Modus"
+        },
+        "data_description": {
+          "mode": "Bei „Alle Mitglieder“ gehen Befehle an alle Mitglieder. Bei „Erstes verfügbares Mitglied“ übernimmt die Gruppe das erste Mitglied in der angegebenen Reihenfolge, das verfügbar ist, und alle Befehle, auch Medien und Durchsagen, gehen nur an dieses Mitglied."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "media_player": {
+        "data": {
+          "mode": "Modus"
+        },
+        "data_description": {
+          "mode": "Bei „Alle Mitglieder“ gehen Befehle an alle Mitglieder. Bei „Erstes verfügbares Mitglied“ übernimmt die Gruppe das erste Mitglied in der angegebenen Reihenfolge, das verfügbar ist, und alle Befehle, auch Medien und Durchsagen, gehen nur an dieses Mitglied."
+        }
+      }
+    }
+  },
+  "selector": {
+    "mode": {
+      "options": {
+        "all": "Alle Mitglieder",
+        "first_available": "Erstes verfügbares Mitglied"
+      }
+    }
+  }
+}
