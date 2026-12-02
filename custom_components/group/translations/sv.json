@@ -9,7 +9,7 @@
                     "name": "Namn"
                 },
                 "data_description": {
-                    "all": "Om aktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* endast n\u00e4r alla medlemmar \u00e4r *p\u00e5*. Om inaktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* n\u00e4r minst en medlem \u00e4r *p\u00e5*."
+                    "all": "N\u00e4r alternativet \u00e4r aktiverat \u00e4r gruppens tillst\u00e5nd *p\u00e5* endast om alla medlemmar \u00e4r *p\u00e5*. N\u00e4r det \u00e4r inaktiverat \u00e4r tillst\u00e5ndet *p\u00e5* om minst en medlem \u00e4r *p\u00e5*."
                 },
                 "title": "Skapa grupp"
             },
@@ -61,7 +61,7 @@
                     "name": "Namn"
                 },
                 "data_description": {
-                    "all": "Om aktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* endast n\u00e4r alla medlemmar \u00e4r *p\u00e5*. Om inaktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* n\u00e4r minst en medlem \u00e4r *p\u00e5*."
+                    "all": "N\u00e4r alternativet \u00e4r aktiverat \u00e4r gruppens tillst\u00e5nd *p\u00e5* endast om alla medlemmar \u00e4r *p\u00e5*. N\u00e4r det \u00e4r inaktiverat \u00e4r tillst\u00e5ndet *p\u00e5* om minst en medlem \u00e4r *p\u00e5*."
                 },
                 "title": "Skapa grupp"
             },
@@ -102,7 +102,7 @@
                     "unit_of_measurement": "M\u00e5ttenhet"
                 },
                 "data_description": {
-                    "ignore_non_numeric": "Om aktiverat ber\u00e4knas gruppens tillst\u00e5nd om minst en medlem har ett numeriskt v\u00e4rde. Om inaktiverat ber\u00e4knas gruppens tillst\u00e5nd endast om alla gruppmedlemmar har numeriska v\u00e4rden."
+                    "ignore_non_numeric": "Om alternativet \u00e4r aktiverat ber\u00e4knas gruppens tillst\u00e5nd n\u00e4r minst en medlem har ett numeriskt v\u00e4rde. Om det \u00e4r inaktiverat ber\u00e4knas tillst\u00e5ndet endast n\u00e4r alla gruppmedlemmar har numeriska v\u00e4rden."
                 },
                 "title": "Skapa grupp"
             },
@@ -114,23 +114,23 @@
                     "name": "Namn"
                 },
                 "data_description": {
-                    "all": "Om aktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* endast n\u00e4r alla medlemmar \u00e4r *p\u00e5*. Om inaktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* n\u00e4r minst en medlem \u00e4r *p\u00e5*."
+                    "all": "N\u00e4r alternativet \u00e4r aktiverat \u00e4r gruppens tillst\u00e5nd *p\u00e5* endast om alla medlemmar \u00e4r *p\u00e5*. N\u00e4r det \u00e4r inaktiverat \u00e4r tillst\u00e5ndet *p\u00e5* om minst en medlem \u00e4r *p\u00e5*."
                 },
                 "title": "Skapa grupp"
             },
             "user": {
                 "description": "Med grupper kan du skapa en ny entitet som representerar flera entiteter av samma typ.",
                 "menu_options": {
-                    "binary_sensor": "Bin\u00e4r sensorgrupp",
+                    "binary_sensor": "Bin\u00e4rsensorgrupp",
                     "button": "Knappgrupp",
                     "calendar": "Kalendergrupp",
-                    "cover": "Skyddsgrupp",
+                    "cover": "Jalusigrupp",
                     "event": "H\u00e4ndelsegrupp",
                     "fan": "Fl\u00e4ktgrupp",
                     "light": "Lampgrupp",
                     "lock": "L\u00e5sgrupp",
                     "media_player": "Mediaspelargrupp",
-                    "notify": "Aviseringsgrupp",
+                    "notify": "Avisera grupp",
                     "sensor": "Sensorgrupp",
                     "switch": "Brytargrupp",
                     "valve": "Ventilgrupp"
@@ -145,7 +145,7 @@
                     "name": "Namn"
                 },
                 "data_description": {
-                    "all": "Om aktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* endast n\u00e4r alla medlemmar \u00e4r *p\u00e5*. Om inaktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* n\u00e4r minst en medlem \u00e4r *p\u00e5*."
+                    "all": "N\u00e4r alternativet \u00e4r aktiverat \u00e4r gruppens tillst\u00e5nd *p\u00e5* endast om alla medlemmar \u00e4r *p\u00e5*. N\u00e4r det \u00e4r inaktiverat \u00e4r tillst\u00e5ndet *p\u00e5* om minst en medlem \u00e4r *p\u00e5*."
                 },
                 "title": "Skapa grupp"
             }
@@ -175,20 +175,20 @@
     },
     "issues": {
         "device_classes_not_matching": {
-            "description": "Enhetsklasser `{device_classes}` p\u00e5 k\u00e4llentiteterna `{source_entities}` m\u00e5ste vara identiska f\u00f6r sensorgruppen `{entity_id}`.\n\nKorrigera enhetsklasserna p\u00e5 k\u00e4llentiteterna och ladda om gruppsensorn f\u00f6r att \u00e5tg\u00e4rda problemet.",
-            "title": "Enhetsklasserna \u00e4r inte korrekta"
+            "description": "Enhetsklasserna `{device_classes}` f\u00f6r k\u00e4llentiteterna `{source_entities}` m\u00e5ste vara desamma i sensorgruppen `{entity_id}`.\n\nKorrigera enhetsklasserna f\u00f6r k\u00e4llentiteterna och ladda om gruppsensorn f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "Enhetsklasserna st\u00e4mmer inte \u00f6verens"
         },
         "state_classes_not_matching": {
-            "description": "Tillst\u00e5ndsklasserna `{state_classes}` p\u00e5 k\u00e4llentiteterna `{source_entities}` m\u00e5ste vara identiska f\u00f6r sensorgruppen `{entity_id}`. \n \nKorrigera tillst\u00e5ndsklasserna p\u00e5 k\u00e4llentiteterna och ladda om gruppsensorn f\u00f6r att \u00e5tg\u00e4rda problemet.",
-            "title": "Tillst\u00e5ndsklasser \u00e4r inte korrekta"
+            "description": "Tillst\u00e5ndsklasserna `{state_classes}` f\u00f6r k\u00e4llentiteterna `{source_entities}` m\u00e5ste vara desamma i sensorgruppen `{entity_id}`.\n\nKorrigera tillst\u00e5ndsklasserna f\u00f6r k\u00e4llentiteterna och ladda om gruppsensorn f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "Tillst\u00e5ndsklasserna st\u00e4mmer inte \u00f6verens"
         },
         "uoms_not_matching_device_class": {
-            "description": "M\u00e5ttenheten `{uoms}` f\u00f6r ing\u00e5ngssensorerna `{source_entities}` \u00e4r inte kompatibla och kan inte konverteras med enhetsklassen `{device_class}` f\u00f6r sensorgruppen `{entity_id}`.\n\nKorrigera m\u00e5ttenheten p\u00e5 k\u00e4llentiteterna och ladda om gruppsensorn f\u00f6r att \u00e5tg\u00e4rda problemet.",
-            "title": "M\u00e5ttenheterna \u00e4r inte korrekta"
+            "description": "M\u00e5ttenheterna `{uoms}` f\u00f6r k\u00e4llsensorerna `{source_entities}` \u00e4r inkompatibla och kan inte konverteras med enhetsklassen `{device_class}` f\u00f6r sensorgruppen `{entity_id}`.\n\nKorrigera m\u00e5ttenheterna f\u00f6r k\u00e4llentiteterna och ladda om gruppsensorn f\u00f6r att \u00e5tg\u00e4rda problemet.",
+            "title": "M\u00e5ttenheterna st\u00e4mmer inte \u00f6verens"
         },
         "uoms_not_matching_no_device_class": {
-            "description": "M\u00e5ttenheterna `{uoms}` f\u00f6r ing\u00e5ngssensorerna `{source_entities}` \u00e4r inte kompatibla om man inte anv\u00e4nder en enhetsklass p\u00e5 sensorgruppen `{entity_id}`.\n\nKorrigera m\u00e5ttenheten p\u00e5 k\u00e4llentiteterna eller st\u00e4ll in en korrekt enhetsklass p\u00e5 sensorgruppen och ladda om gruppsensorn f\u00f6r att \u00e5tg\u00e4rda problemet.",
-            "title": "M\u00e5ttenheterna \u00e4r inte korrekta"
+            "description": "M\u00e5ttenheterna `{uoms}` f\u00f6r k\u00e4llsensorerna `{source_entities}` \u00e4r inte kompatibla n\u00e4r sensorgruppen `{entity_id}` saknar enhetsklass.\n\nKorrigera m\u00e5ttenheterna f\u00f6r k\u00e4llentiteterna eller ange en l\u00e4mplig enhetsklass f\u00f6r sensorgruppen och ladda sedan om gruppsensorn.",
+            "title": "M\u00e5ttenheterna st\u00e4mmer inte \u00f6verens"
         }
     },
     "options": {
@@ -200,7 +200,7 @@
                     "hide_members": "D\u00f6lj medlemmar"
                 },
                 "data_description": {
-                    "all": "Om aktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* endast n\u00e4r alla medlemmar \u00e4r *p\u00e5*. Om inaktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* n\u00e4r minst en medlem \u00e4r *p\u00e5*."
+                    "all": "N\u00e4r alternativet \u00e4r aktiverat \u00e4r gruppens tillst\u00e5nd *p\u00e5* endast om alla medlemmar \u00e4r *p\u00e5*. N\u00e4r det \u00e4r inaktiverat \u00e4r tillst\u00e5ndet *p\u00e5* om minst en medlem \u00e4r *p\u00e5*."
                 }
             },
             "button": {
@@ -234,7 +234,7 @@
                     "hide_members": "D\u00f6lj medlemmar"
                 },
                 "data_description": {
-                    "all": "Om aktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* endast n\u00e4r alla medlemmar \u00e4r *p\u00e5*. Om inaktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* n\u00e4r minst en medlem \u00e4r *p\u00e5*."
+                    "all": "N\u00e4r alternativet \u00e4r aktiverat \u00e4r gruppens tillst\u00e5nd *p\u00e5* endast om alla medlemmar \u00e4r *p\u00e5*. N\u00e4r det \u00e4r inaktiverat \u00e4r tillst\u00e5ndet *p\u00e5* om minst en medlem \u00e4r *p\u00e5*."
                 }
             },
             "lock": {
@@ -267,7 +267,7 @@
                     "unit_of_measurement": "M\u00e5ttenhet"
                 },
                 "data_description": {
-                    "ignore_non_numeric": "Om aktiverat ber\u00e4knas gruppens tillst\u00e5nd om minst en medlem har ett numeriskt v\u00e4rde. Om inaktiverat ber\u00e4knas gruppens tillst\u00e5nd endast om alla gruppmedlemmar har numeriska v\u00e4rden."
+                    "ignore_non_numeric": "Om alternativet \u00e4r aktiverat ber\u00e4knas gruppens tillst\u00e5nd n\u00e4r minst en medlem har ett numeriskt v\u00e4rde. Om det \u00e4r inaktiverat ber\u00e4knas tillst\u00e5ndet endast n\u00e4r alla gruppmedlemmar har numeriska v\u00e4rden."
                 }
             },
             "switch": {
@@ -277,7 +277,7 @@
                     "hide_members": "D\u00f6lj medlemmar"
                 },
                 "data_description": {
-                    "all": "Om aktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* endast n\u00e4r alla medlemmar \u00e4r *p\u00e5*. Om inaktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* n\u00e4r minst en medlem \u00e4r *p\u00e5*."
+                    "all": "N\u00e4r alternativet \u00e4r aktiverat \u00e4r gruppens tillst\u00e5nd *p\u00e5* endast om alla medlemmar \u00e4r *p\u00e5*. N\u00e4r det \u00e4r inaktiverat \u00e4r tillst\u00e5ndet *p\u00e5* om minst en medlem \u00e4r *p\u00e5*."
                 }
             },
             "valve": {
@@ -287,7 +287,7 @@
                     "hide_members": "D\u00f6lj medlemmar"
                 },
                 "data_description": {
-                    "all": "Om aktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* endast n\u00e4r alla medlemmar \u00e4r *p\u00e5*. Om inaktiverat s\u00e5 kommer gruppens tillst\u00e5nd vara *p\u00e5* n\u00e4r minst en medlem \u00e4r *p\u00e5*."
+                    "all": "N\u00e4r alternativet \u00e4r aktiverat \u00e4r gruppens tillst\u00e5nd *p\u00e5* endast om alla medlemmar \u00e4r *p\u00e5*. N\u00e4r det \u00e4r inaktiverat \u00e4r tillst\u00e5ndet *p\u00e5* om minst en medlem \u00e4r *p\u00e5*."
                 }
             }
         }
@@ -295,14 +295,14 @@
     "selector": {
         "type": {
             "options": {
-                "first_available": "F\u00f6rst tillg\u00e4ngliga",
+                "first_available": "F\u00f6rsta tillg\u00e4ngliga",
                 "last": "Senast uppdaterad",
-                "max": "Maximalt",
+                "max": "Maximum",
                 "mean": "Aritmetiskt medelv\u00e4rde",
                 "median": "Median",
                 "min": "Minimum",
                 "product": "Produkt",
-                "range": "Statistiskt intervall",
+                "range": "Variationsbredd",
                 "stdev": "Standardavvikelse",
                 "sum": "Summa"
             }
@@ -317,7 +317,7 @@
             "description": "Tar bort en grupp.",
             "fields": {
                 "object_id": {
-                    "description": "Objekt-ID f\u00f6r denna grupp. Detta objekt-ID anv\u00e4nds som en del av entitets-ID:t. Format f\u00f6r entitets-ID: [dom\u00e4n].[objekt_id].",
+                    "description": "Objekt-ID f\u00f6r gruppen. Objekt-ID:t ing\u00e5r i entitets-ID:t. Format f\u00f6r entitets-ID: [domain].[object_id].",
                     "name": "Objekt-ID"
                 }
             },
@@ -347,7 +347,7 @@
                     "name": "Namn"
                 },
                 "object_id": {
-                    "description": "Objekt-ID f\u00f6r denna grupp. Detta objekt-ID anv\u00e4nds som en del av entitets-ID:t. Format f\u00f6r entitets-ID: [dom\u00e4n].[objekt_id].",
+                    "description": "Objekt-ID f\u00f6r gruppen. Objekt-ID:t ing\u00e5r i entitets-ID:t. Format f\u00f6r entitets-ID: [domain].[object_id].",
                     "name": "Objekt-ID"
                 },
                 "remove_entities": {

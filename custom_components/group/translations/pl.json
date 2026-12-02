@@ -312,7 +312,8 @@
                     "description": "Lista cz\u0142onk\u00f3w, kt\u00f3rzy maj\u0105 zosta\u0107 usuni\u0119ci z grupy. Nie mo\u017cna u\u017cywa\u0107 w po\u0142\u0105czeniu z opcjami \"Encje\" lub \"Dodaj jednostki\".",
                     "name": "Usu\u0144 encje"
                 }
-            }
+            },
+            "name": "Ustaw"
         }
     },
     "title": "Grupa"

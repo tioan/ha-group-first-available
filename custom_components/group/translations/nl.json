@@ -8,6 +8,9 @@
                     "hide_members": "Verberg leden",
                     "name": "Naam"
                 },
+                "data_description": {
+                    "all": "Als dit is ingeschakeld, is de groep alleen aan als alle leden aan zijn. Als dit is uitgeschakeld, is de groep aan als minstens \u00e9\u00e9n lid aan is."
+                },
                 "title": "Groep aanmaken"
             },
             "button": {
@@ -57,6 +60,9 @@
                     "hide_members": "Verberg leden",
                     "name": "Naam"
                 },
+                "data_description": {
+                    "all": "Als dit is ingeschakeld, is de groep alleen aan als alle leden aan zijn. Als dit is uitgeschakeld, is de groep aan als minstens \u00e9\u00e9n lid aan is."
+                },
                 "title": "Groep aanmaken"
             },
             "lock": {
@@ -95,6 +101,9 @@
                     "type": "Type",
                     "unit_of_measurement": "Meeteenheid"
                 },
+                "data_description": {
+                    "ignore_non_numeric": "Als dit is ingeschakeld, wordt de status van de groep berekend zodra minstens \u00e9\u00e9n lid een numerieke waarde heeft. Als dit is uitgeschakeld, wordt de status alleen berekend als alle leden numerieke waarden hebben."
+                },
                 "title": "Groep aanmaken"
             },
             "switch": {
@@ -104,21 +113,27 @@
                     "hide_members": "Verberg leden",
                     "name": "Naam"
                 },
+                "data_description": {
+                    "all": "Als dit is ingeschakeld, is de groep alleen aan als alle leden aan zijn. Als dit is uitgeschakeld, is de groep aan als minstens \u00e9\u00e9n lid aan is."
+                },
                 "title": "Groep aanmaken"
             },
             "user": {
-                "description": "Met groepen kunt u een nieuwe entiteit cre\u00ebren die meerdere entiteiten van hetzelfde type vertegenwoordigt.",
+                "description": "Met groepen kun je een nieuwe entiteit maken die meerdere entiteiten van hetzelfde type vertegenwoordigt.",
                 "menu_options": {
                     "binary_sensor": "Binaire-sensorgroep",
+                    "button": "Knopgroep",
                     "calendar": "Agendagroep",
                     "cover": "Bedekkingsgroep",
-                    "event": "Gebeurtenis groep",
+                    "event": "Gebeurtenisgroep",
                     "fan": "Ventilatorgroep",
                     "light": "Lichtgroep",
                     "lock": "Slotgroep",
                     "media_player": "Mediaspelergroep",
-                    "sensor": "Sensor groep",
-                    "switch": "Schakelaargroep"
+                    "notify": "Notificatiegroep",
+                    "sensor": "Sensorgroep",
+                    "switch": "Schakelaargroep",
+                    "valve": "Klepgroep"
                 },
                 "title": "Groep aanmaken"
             },
@@ -128,6 +143,9 @@
                     "entities": "Leden",
                     "hide_members": "Verberg leden",
                     "name": "Naam"
+                },
+                "data_description": {
+                    "all": "Als dit is ingeschakeld, is de groep alleen aan als alle leden aan zijn. Als dit is uitgeschakeld, is de groep aan als minstens \u00e9\u00e9n lid aan is."
                 },
                 "title": "Groep aanmaken"
             }
@@ -155,6 +173,24 @@
             }
         }
     },
+    "issues": {
+        "device_classes_not_matching": {
+            "description": "De apparaatklassen `{device_classes}` van de bronentiteiten `{source_entities}` moeten gelijk zijn voor sensorgroep `{entity_id}`.\n\nCorrigeer de apparaatklassen van de bronentiteiten en herlaad de sensorgroep om dit probleem op te lossen.",
+            "title": "Apparaatklassen zijn niet correct"
+        },
+        "state_classes_not_matching": {
+            "description": "De statusklassen `{state_classes}` van de bronentiteiten `{source_entities}` moeten gelijk zijn voor sensorgroep `{entity_id}`.\n\nCorrigeer de statusklassen van de bronentiteiten en herlaad de sensorgroep om dit probleem op te lossen.",
+            "title": "Statusklassen zijn niet correct"
+        },
+        "uoms_not_matching_device_class": {
+            "description": "De meeteenheden `{uoms}` van de invoersensoren `{source_entities}` zijn niet compatibel en kunnen niet worden omgerekend met de apparaatklasse `{device_class}` van sensorgroep `{entity_id}`.\n\nCorrigeer de meeteenheid van de bronentiteiten en herlaad de sensorgroep om dit probleem op te lossen.",
+            "title": "Meeteenheden zijn niet correct"
+        },
+        "uoms_not_matching_no_device_class": {
+            "description": "De meeteenheden `{uoms}` van de invoersensoren `{source_entities}` zijn niet compatibel als sensorgroep `{entity_id}` geen apparaatklasse gebruikt.\n\nCorrigeer de meeteenheid van de bronentiteiten of stel een passende apparaatklasse in op de sensorgroep en herlaad de sensorgroep om dit probleem op te lossen.",
+            "title": "Meeteenheden zijn niet correct"
+        }
+    },
     "options": {
         "step": {
             "binary_sensor": {
@@ -162,6 +198,9 @@
                     "all": "Alle entiteiten",
                     "entities": "Leden",
                     "hide_members": "Verberg leden"
+                },
+                "data_description": {
+                    "all": "Als dit is ingeschakeld, is de groep alleen aan als alle leden aan zijn. Als dit is uitgeschakeld, is de groep aan als minstens \u00e9\u00e9n lid aan is."
                 }
             },
             "button": {
@@ -193,6 +232,9 @@
                     "all": "Alle entiteiten",
                     "entities": "Leden",
                     "hide_members": "Verberg leden"
+                },
+                "data_description": {
+                    "all": "Als dit is ingeschakeld, is de groep alleen aan als alle leden aan zijn. Als dit is uitgeschakeld, is de groep aan als minstens \u00e9\u00e9n lid aan is."
                 }
             },
             "lock": {
@@ -218,11 +260,14 @@
                     "device_class": "Apparaatklasse (device class)",
                     "entities": "Leden",
                     "hide_members": "Verberg leden",
-                    "ignore_non_numeric": "Negeer niet-numeriek",
+                    "ignore_non_numeric": "Niet-numerieke waarden negeren",
                     "round_digits": "Waarde afronden op aantal decimalen",
                     "state_class": "Statusklasse (state class)",
                     "type": "Type",
                     "unit_of_measurement": "Meeteenheid"
+                },
+                "data_description": {
+                    "ignore_non_numeric": "Als dit is ingeschakeld, wordt de status van de groep berekend zodra minstens \u00e9\u00e9n lid een numerieke waarde heeft. Als dit is uitgeschakeld, wordt de status alleen berekend als alle leden numerieke waarden hebben."
                 }
             },
             "switch": {
@@ -230,6 +275,9 @@
                     "all": "Alle entiteiten",
                     "entities": "Leden",
                     "hide_members": "Verberg leden"
+                },
+                "data_description": {
+                    "all": "Als dit is ingeschakeld, is de groep alleen aan als alle leden aan zijn. Als dit is uitgeschakeld, is de groep aan als minstens \u00e9\u00e9n lid aan is."
                 }
             },
             "valve": {
@@ -237,6 +285,9 @@
                     "all": "Alle entiteiten",
                     "entities": "Leden",
                     "hide_members": "Verberg leden"
+                },
+                "data_description": {
+                    "all": "Als dit is ingeschakeld, is de groep alleen aan als alle leden aan zijn. Als dit is uitgeschakeld, is de groep aan als minstens \u00e9\u00e9n lid aan is."
                 }
             }
         }
@@ -244,6 +295,7 @@
     "selector": {
         "type": {
             "options": {
+                "first_available": "Eerste beschikbare",
                 "last": "Meest recent bijgewerkt",
                 "max": "Maximum",
                 "mean": "Rekenkundig gemiddelde",
@@ -251,13 +303,14 @@
                 "min": "Minimum",
                 "product": "Product",
                 "range": "Statistisch bereik",
+                "stdev": "Standaarddeviatie",
                 "sum": "Som"
             }
         }
     },
     "services": {
         "reload": {
-            "description": "Herlaadt groepsconfiguratie, entiteiten en meldingsservices vanuit YAML-configuratie.",
+            "description": "Herlaadt groepsconfiguratie, entiteiten en notificatieservices vanuit de YAML-configuratie.",
             "name": "Groepen opnieuw laden"
         },
         "remove": {
@@ -265,7 +318,7 @@
             "fields": {
                 "object_id": {
                     "description": "Object-ID van deze groep. Deze object-ID wordt gebruikt als onderdeel van de entiteits-ID. Indeling van entiteits-ID: [domein].[object_id].",
-                    "name": "Object ID"
+                    "name": "Object-ID"
                 }
             },
             "name": "Groep verwijderen"
@@ -274,7 +327,7 @@
             "description": "Maakt een groep aan of werkt deze bij.",
             "fields": {
                 "add_entities": {
-                    "description": "Lijst van leden die aan de groep moeten worden toegevoegd. Kan niet worden gebruikt in combinatie met `Entities` of `Entiteiten verwijderen`.",
+                    "description": "Lijst van leden die aan de groep moeten worden toegevoegd. Kan niet worden gebruikt in combinatie met `Entiteiten` of `Entiteiten verwijderen`.",
                     "name": "Entiteiten toevoegen"
                 },
                 "all": {
@@ -295,11 +348,11 @@
                 },
                 "object_id": {
                     "description": "Object-ID van deze groep. Deze object-ID wordt gebruikt als onderdeel van de entiteits-ID. Indeling van entiteits-ID: [domein].[object_id].",
-                    "name": "Object ID"
+                    "name": "Object-ID"
                 },
                 "remove_entities": {
                     "description": "Lijst van leden die uit een groep moeten worden verwijderd. Kan niet worden gebruikt in combinatie met `Entiteiten` of `Entiteiten toevoegen`.",
-                    "name": "Verwijder entiteiten"
+                    "name": "Entiteiten verwijderen"
                 }
             },
             "name": "Groep instellen"
